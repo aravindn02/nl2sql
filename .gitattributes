@@ -1,0 +1,2 @@
+nl2sql_t5_epoch3 filter=lfs diff=lfs merge=lfs -text
+nl2sql_t5_epoch3/** filter=lfs diff=lfs merge=lfs -text
